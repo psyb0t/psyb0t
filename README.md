@@ -35,8 +35,8 @@
 
 - [docker-audiolla](https://github.com/psyb0t/docker-audiolla) · Python · ★ 6 · 4 forks · [docs](https://psyb0t.github.io/docker-audiolla/): Self-hosted audio API in one Docker container. Stem separation, mastering, MIR (BPM/key/chords), audio→MIDI, text-to-music + SFX (MusicGen/Stable Audio/Riffusion/AudioLDM2), diarization, speech enhancement, restoration, embeddings + zero-shot tagging, workflows, async + webhooks. REST + MCP. CPU + CUDA.
 - [docker-flickies](https://github.com/psyb0t/docker-flickies) · Python · ★ 1 · 1 fork · [docs](https://psyb0t.github.io/docker-flickies/): Self-hosted video API in one Docker container. Lipsync (LatentSync 1.5, Wav2Lip), face restoration (GFPGAN), ffmpeg ops (trim/concat/transcode/scale/mux/extract/thumbnail/gif), ffprobe metadata, async jobs + webhooks. REST + MCP. CPU + CUDA. Drive from shell, generated Go/Python clients, or LLM agent.
+- [docker-mediaproc](https://github.com/psyb0t/docker-mediaproc) · Shell · ★ 1: Containerized media processing tools over SSH. Drop files in, run ffmpeg/sox/imagemagick over SSH, get your shit out. No shell access, no bullshit - just a locked-down Python wrapper that only lets you run what you're supposed to run.
 - [assctl](https://github.com/psyb0t/assctl) · Go · [docs](https://psyb0t.github.io/assctl/): Give your ASS subtitles some fucking style. Go library and CLI to create, inspect, edit, validate, and theme subtitles with colors, backgrounds, and karaoke tags.
-- [docker-mediaproc](https://github.com/psyb0t/docker-mediaproc) · Shell: Containerized media processing tools over SSH. Drop files in, run ffmpeg/sox/imagemagick over SSH, get your shit out. No shell access, no bullshit - just a locked-down Python wrapper that only lets you run what you're supposed to run.
 
 ### Browser and device automation
 
