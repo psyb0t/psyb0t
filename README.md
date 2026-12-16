@@ -1,3 +1,23 @@
+[Browse the project site](https://psyb0t.github.io/projects/)
+
+## Contents
+
+- [Popular repositories](#popular-repositories)
+- [AI coding agents](#ai-coding-agents)
+- [Self-hosted AI services](#self-hosted-ai-services)
+- [Media processing](#media-processing)
+- [Browser and device automation](#browser-and-device-automation)
+- [Trading](#trading)
+- [Code generation](#code-generation)
+- [Go libraries and tooling](#go-libraries-and-tooling)
+- [Radio and hardware](#radio-and-hardware)
+- [Self-hosted services and MCP servers](#self-hosted-services-and-mcp-servers)
+- [Privacy, offline and networking](#privacy-offline-and-networking)
+- [Sysadmin and DevOps](#sysadmin-and-devops)
+- [API clients](#api-clients)
+
+## Popular repositories
+
 <!-- top-repos:start -->
 <a href="https://github.com/psyb0t/piraterf"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/piraterf-dark.svg"><img alt="piraterf: PIrateRF transforms your Raspberry Pi Zero W into a portable RF signal generator that spawns its own WiFi hotspot. Control everything from FM broadcasts to digital modes through your browser - hack the airwaves from anywhere! 📡⚡ (Go, 295 stars, 35 forks)" src="cards/piraterf-light.svg" width="49%"></picture></a> <a href="https://github.com/psyb0t/docker-stealthy-auto-browse"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/docker-stealthy-auto-browse-dark.svg"><img alt="docker-stealthy-auto-browse: Stealth browser automation that actually works. Runs Camoufox (custom Firefox) in Docker with zero Chrome DevTools Protocol exposure, real OS-level mouse and keyboard input via PyAutoGUI, and a JSON HTTP API + MCP server to control it all remotely. Watch it live via noVNC. (Python, 104 stars, 18 forks)" src="cards/docker-stealthy-auto-browse-light.svg" width="49%"></picture></a>
 <a href="https://github.com/psyb0t/offgrid-tools"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/offgrid-tools-dark.svg"><img alt="offgrid-tools: Self-contained offline environment providing local AI chat, offline Wikipedia/content archives, IRC communication, audio streaming, file server, and development tools. Designed for zero internet dependency - download once, run anywhere. Perfect for remote areas, emergency scenarios, or escaping surveillance capitalism. (Shell, 69 stars, 6 forks)" src="cards/offgrid-tools-light.svg" width="49%"></picture></a> <a href="https://github.com/psyb0t/safe-stremio"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/safe-stremio-dark.svg"><img alt="safe-stremio: Safe-Stremio is your gateway to running Stremio Server and Stremio Web within a Docker container, wrapped in layers of security, anonymity, and badassery. This ain't your grandma's streaming setup. This is for digital pirates and cyberpunks who value privacy and control. (Shell, 42 stars, 3 forks)" src="cards/safe-stremio-light.svg" width="49%"></picture></a>
@@ -22,7 +42,7 @@
 - [aigate](https://github.com/psyb0t/aigate) · Shell · ★ 19 · 4 forks · [docs](https://psyb0t.github.io/aigate/): A self-hosted AI platform: inference, tool use, browser automation, image generation, speech synthesis, transcription, object storage, agentic code execution, and more, behind a single OpenAI-compatible endpoint. One docker-compose up.
 - [docker-talkies](https://github.com/psyb0t/docker-talkies) · Python · ★ 8 · 5 forks · [docs](https://psyb0t.github.io/docker-talkies/): Self-hosted Docker speech API for OpenAI-compatible transcription and text-to-speech, streaming ASR, voice cloning, phoneme recognition, and MCP.
 - [cli-llm-chat](https://github.com/psyb0t/cli-llm-chat) · Python · ★ 5: Welcome to the digital thunderdome, you keyboard-smashing lunatics! This ain't your grandma's chatbot, it's a CLI-powered, LLM-fueled beast! And guess what? It also supports Telegram integration right out of the box. Get ready to unleash the madness!
-- [docker-predictalot](https://github.com/psyb0t/docker-predictalot) · Python · ★ 5: Self-hosted forecasting + prediction service. Five zero-shot time-series foundation models (Chronos-2, TimesFM 2.5, Moirai-2, Toto-1, Sundial) across six forecast types, plus nine supervised tabular ML backends (LightGBM, XGBoost, sklearn family) with calibrated / stacking / diversified meta-learners. Unified REST API + MCP server.
+- [docker-predictalot](https://github.com/psyb0t/docker-predictalot) · Python · ★ 5: Self-hosted zero-shot time-series forecasting over REST and MCP, with Kronos for OHLCV candles. Train and serve tabular models over REST.
 - [docker-qwenspeak](https://github.com/psyb0t/docker-qwenspeak) · Python · ★ 4: Qwen3-TTS over SSH. Pick a voice, clone a voice, design a voice - all through a YAML config piped via stdin. Models run locally, no API keys, no cloud bullshit.
 - [decidealot](https://github.com/psyb0t/decidealot) · Python · ★ 3 · [docs](https://psyb0t.github.io/decidealot/): Make the call. Run local Laya, Von, CLM or hosted Jev for typed classification and scoring through one HTTP and MCP API, with resource-aware batches.
 - [2xbrainz](https://github.com/psyb0t/2xbrainz) · Python · ★ 1: A second brain for conversations you're already having: listens to your mic and system audio as two separate streams, transcribes both live, works out when the other side shut up, and hands you a reply draft before you panic. It drafts, never sends or speaks for you. Alpha: live capture is Linux/PipeWire only.
