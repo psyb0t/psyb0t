@@ -1,23 +1,3 @@
-[Browse the project site](https://psyb0t.github.io/projects/)
-
-## Contents
-
-- [Popular repositories](#popular-repositories)
-- [AI coding agents](#ai-coding-agents)
-- [Self-hosted AI services](#self-hosted-ai-services)
-- [Media processing](#media-processing)
-- [Browser and device automation](#browser-and-device-automation)
-- [Trading](#trading)
-- [Code generation](#code-generation)
-- [Go libraries and tooling](#go-libraries-and-tooling)
-- [Radio and hardware](#radio-and-hardware)
-- [Self-hosted services and MCP servers](#self-hosted-services-and-mcp-servers)
-- [Privacy, offline and networking](#privacy-offline-and-networking)
-- [Sysadmin and DevOps](#sysadmin-and-devops)
-- [API clients](#api-clients)
-
-## Popular repositories
-
 <!-- top-repos:start -->
 <a href="https://github.com/psyb0t/piraterf"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/piraterf-dark.svg"><img alt="piraterf: PIrateRF transforms your Raspberry Pi Zero W into a portable RF signal generator that spawns its own WiFi hotspot. Control everything from FM broadcasts to digital modes through your browser - hack the airwaves from anywhere! 📡⚡ (Go, 295 stars, 35 forks)" src="cards/piraterf-light.svg" width="49%"></picture></a> <a href="https://github.com/psyb0t/docker-stealthy-auto-browse"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/docker-stealthy-auto-browse-dark.svg"><img alt="docker-stealthy-auto-browse: Stealth browser automation that actually works. Runs Camoufox (custom Firefox) in Docker with zero Chrome DevTools Protocol exposure, real OS-level mouse and keyboard input via PyAutoGUI, and a JSON HTTP API + MCP server to control it all remotely. Watch it live via noVNC. (Python, 104 stars, 18 forks)" src="cards/docker-stealthy-auto-browse-light.svg" width="49%"></picture></a>
 <a href="https://github.com/psyb0t/offgrid-tools"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/offgrid-tools-dark.svg"><img alt="offgrid-tools: Self-contained offline environment providing local AI chat, offline Wikipedia/content archives, IRC communication, audio streaming, file server, and development tools. Designed for zero internet dependency - download once, run anywhere. Perfect for remote areas, emergency scenarios, or escaping surveillance capitalism. (Shell, 69 stars, 6 forks)" src="cards/offgrid-tools-light.svg" width="49%"></picture></a> <a href="https://github.com/psyb0t/safe-stremio"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/safe-stremio-dark.svg"><img alt="safe-stremio: Safe-Stremio is your gateway to running Stremio Server and Stremio Web within a Docker container, wrapped in layers of security, anonymity, and badassery. This ain't your grandma's streaming setup. This is for digital pirates and cyberpunks who value privacy and control. (Shell, 42 stars, 3 forks)" src="cards/safe-stremio-light.svg" width="49%"></picture></a>
