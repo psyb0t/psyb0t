@@ -98,6 +98,7 @@
 - [docker-modembox](https://github.com/psyb0t/docker-modembox) · Python · [docs](https://psyb0t.github.io/docker-modembox/): Self-hosted USB modem gateway with SMS, voice calls, and AT commands through a web console, HTTP API, and MCP server.
 - [docker-monero](https://github.com/psyb0t/docker-monero) · Go · [docs](https://psyb0t.github.io/docker-monero/): Monero node and programmatic wallets over HTTP and MCP, in one Docker container.
 - [gitrakz](https://github.com/psyb0t/gitrakz) · Go: Self-hosted GitHub activity tracker that syncs your gh activity into SQLite and runs template-driven timeline, session, and report views.
+- [linksosmol](https://github.com/psyb0t/linksosmol) · Go · [docs](https://psyb0t.github.io/linksosmol/): Self-hosted URL shortener with REST and MCP for link management, plus immediate or timed redirects.
 - [rankrat](https://github.com/psyb0t/rankrat) · Python · [docs](https://psyb0t.github.io/rankrat/): Self-hosted MCP and REST server that audits, monitors and manages sites you control across Search Console, Bing Webmaster, GA4, Tag Manager, Clarity, Cloudflare, PageSpeed and CrUX.
 
 ### Privacy, offline and networking
